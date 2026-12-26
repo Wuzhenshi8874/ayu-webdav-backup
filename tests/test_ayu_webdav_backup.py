@@ -41,7 +41,7 @@ from typing import Any, Dict, List, Optional, Tuple
 from xml.sax.saxutils import escape as xml_escape
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-PLUGIN_PATH = REPO_ROOT / "plugins" / "webdav_backup" / "ayu_webdav_backup.plugin"
+PLUGIN_PATH = REPO_ROOT / "ayu_webdav_backup.plugin"
 
 # Thread-local active simulated Android device (allows real multi-threaded concurrent device tests!)
 _TL = threading.local()
